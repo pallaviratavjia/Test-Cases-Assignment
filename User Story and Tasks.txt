@@ -1,0 +1,65 @@
+                                       User Story and Tasks
+Web link: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+User Authentication 
+
+User story 1
+
+Login with valid credentials and can access the HR system.
+
+1.login form Implementation (Username, Password, Login button).
+a.UI elements to be present in Login page - Username, password, Login
+b.mandatory fields validation for username and password
+c.Input constraints for username and password
+d.Login Button trigger and error message
+e.If successfully go to dashboard
+f.If failed error message should display
+
+2.Validation of mandatory fields
+a.System should validate mandatory fields when Login button is clicked
+b.Mandatory field is empty then appropriate message should appear
+c.Correct login credentials are added error message should disappear
+d.Mandatory fields should be clearly marked
+
+3.Redirect user to the dashboard upon successful login
+a. Valid Credentials - user enters valid username and password and clicks the Login button
+b. Successful Authentication - user should redirect to dashboard
+c. Correct Landing Page: dashboard widgets or components loaded correctly.
+d.URL Update: browser's URL should update to reflect the dashboard route
+
+User story 2
+
+Login with Invalid credentials with appropriate error message
+
+1.Implement error handling for invalid logins.
+a.When a user enters an incorrect username or password should not log the user in., appropriate error message must be displayed
+b.The page should not refresh or reload upon invalid login
+c.Input values should persist after an invalid login
+
+2.Display user-friendly error messages
+a.error messages must use simple, non-technical language
+b.It should be Directly next to or below the affected field
+c.Error messages must be visibly distinct, using color
+
+3.Lock the account after certain attempts
+a.The system must allow configuration of the maximum number of allowed failed login attempts
+b.The system must lock the user account immediately.
+c.A clear error message should be displayed to the user
+
+User story 3
+
+Reset the password
+1.Add “Forgot your password?” link.
+a.A “Forgot your password?” link must be placed below or near the password field on the login page.
+b.Clicking the link should navigate the user to the password reset page
+
+2.Design password reset page
+a.Form Elements - Username or email address input field, Submit button to request password reset.
+b.The email/username field must be mandatory.
+c.Show a confirmation message
+d.Display a user-friendly error message
+
+3.Implement email-based password reset
+a.The user can access the password reset request page via the “Forgot your password?” link.
+b.Display an inline error message for incorrect email
+c.Send an email containing a secure, time-limited reset link
+d.Redirect the user to the password entry page securely
